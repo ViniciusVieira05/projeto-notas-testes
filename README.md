@@ -1,22 +1,39 @@
-# Projeto Notas — IFPI
+# 📘 Projeto Notas
 
-Exemplo mínimo de testes de unidade com Java 21, JUnit Jupiter 5.13.4 e JaCoCo 0.8.14.
+Projeto em Java desenvolvido na disciplina **Engenharia de Software III**, do curso de Análise e Desenvolvimento de Sistemas do **IFPI – Campus Corrente**.
 
-Abra o pom.xml no IntelliJ ou importe como Existing Maven Projects no Eclipse.
-O tutorial completo está um nível acima: Tutorial.html (abrir no navegador) e LEIA_PRIMEIRO.md.
+O objetivo é praticar **testes automatizados de unidade** com JUnit 5 e analisar a **cobertura de código** com JaCoCo.
 
-Com Maven instalado, execute nesta pasta:
+
+## 🧪 Técnicas de teste aplicadas
+
+- **Particionamento de equivalência:** um representante para cada faixa de valores
+- **Análise de valor limite:** testes nas fronteiras (4,9 / 5,0 / 6,9 / 7,0 / 8,9 / 9,0)
+- **Tabela de decisão:** as 8 combinações das condições de aprovação
+- **Cobertura de código:** instruções e ramos medidos com JaCoCo
+
+---
+
+## 🛠️ Tecnologias
+
+- Java
+- Maven
+- JUnit 5
+- JaCoCo
+
+---
+
+## ▶️ Como executar
 
 ```bash
+# Rodar os testes e gerar o relatório de cobertura
 mvn clean verify
 ```
 
-São três testes. O relatório de cobertura será gerado em target/site/jacoco/index.html.
+O relatório do JaCoCo fica em `target/site/jacoco/index.html`.
 
-Para executar apenas um caso e observar cobertura parcial:
+---
 
-```bash
-mvn clean verify "-Dtest=ResultadoAlunoTest#deveAprovarNotaOito"
-```
+## 👤 Autor
 
-A classe recebe notas finitas entre 0 e 10, como pré-condição didática. A validação de entradas será uma evolução futura.
+**Seu Nome**: estudante de ADS, IFPI – Campus Corrente
