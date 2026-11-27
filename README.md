@@ -36,4 +36,4 @@ O relatório do JaCoCo fica em `target/site/jacoco/index.html`.
 
 ## 👤 Autor
 
-**Seu Nome**: estudante de ADS, IFPI – Campus Corrente
+**Seu Nome**: Vinicius Vieira Romão, ADS, IFPI – Campus Corrente
